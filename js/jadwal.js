@@ -1,4 +1,3 @@
-
 $(function () {
   isiPilihan($("#filterGame")[0], GAME, function (game) { return game.nama; });
   isiPilihan($("#filterHari")[0], HARI, function (label) { return label; });
