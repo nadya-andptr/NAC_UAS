@@ -77,7 +77,7 @@ const JADWAL = [
 ];
 
 const TIM_AWAL = [
-  { id: "T1",  nama: "Garuda Muda",    game: "mlbb",     kapten: "Raka",   asal: "SMK Gemilanh Serang",       anggota: ["RakaGG", "Vino", "Dimz", "Lintang", "Bayu"] },
+  { id: "T1",  nama: "Garuda Muda",    game: "mlbb",     kapten: "Raka",   asal: "SMK Gemilang Serang",       anggota: ["RakaGG", "Vino", "Dimz", "Lintang", "Bayu"] },
   { id: "T2",  nama: "Badak Hitam",    game: "mlbb",     kapten: "Fajar",  asal: "Komunitas Cilegon",       anggota: ["Fjr", "Kiki", "Oman", "Reza", "Tio"] },
   { id: "T3",  nama: "Naga Digital",   game: "mlbb",     kapten: "Dewi",   asal: "Kampus Cakrawala Banten",    anggota: ["DewiX", "Arka", "Nino", "Sam", "Yuda"] },
   { id: "T4",  nama: "Macan Kumbang",  game: "mlbb",     kapten: "Hadi",   asal: "SMA Contoh Pandeglang",   anggota: ["HadiPro", "Rio", "Dani", "Eka", "Gilang"] },
