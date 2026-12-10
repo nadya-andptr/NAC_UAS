@@ -80,10 +80,10 @@ const TIM_AWAL = [
   { id: "T1",  nama: "Garuda Muda",    game: "mlbb",     kapten: "Raka",   asal: "SMK Gemilang Serang",       anggota: ["RakaGG", "Vino", "Dimz", "Lintang", "Bayu"] },
   { id: "T2",  nama: "Badak Hitam",    game: "mlbb",     kapten: "Fajar",  asal: "Komunitas Cilegon",       anggota: ["Fjr", "Kiki", "Oman", "Reza", "Tio"] },
   { id: "T3",  nama: "Naga Digital",   game: "mlbb",     kapten: "Dewi",   asal: "Kampus Cakrawala Banten",    anggota: ["DewiX", "Arka", "Nino", "Sam", "Yuda"] },
-  { id: "T4",  nama: "Macan Kumbang",  game: "mlbb",     kapten: "Hadi",   asal: "SMA Contoh Pandeglang",   anggota: ["HadiPro", "Rio", "Dani", "Eka", "Gilang"] },
+  { id: "T4",  nama: "Macan Kumbang",  game: "mlbb",     kapten: "Hadi",   asal: "SMA Pandawara Pandeglang",   anggota: ["HadiPro", "Rio", "Dani", "Eka", "Gilang"] },
   { id: "T5",  nama: "Srigala Neon",   game: "mlbb",     kapten: "Mira",   asal: "Komunitas Tangerang",     anggota: ["MiraNeon", "Joko", "Lutfi", "Ucup", "Wawan"] },
-  { id: "T6",  nama: "Phoenix Banten", game: "mlbb",     kapten: "Yusuf",  asal: "SMK Contoh Cilegon",      anggota: ["Yus", "Bagas", "Ferdi", "Haikal", "Dito"] },
-  { id: "T7",  nama: "Kraken Squad",   game: "mlbb",     kapten: "Tama",   asal: "Kampus Contoh Serang",    anggota: ["TamaK", "Rafi", "Nabil", "Ical", "Dika"] },
+  { id: "T6",  nama: "Phoenix Banten", game: "mlbb",     kapten: "Yusuf",  asal: "SMK Sejuta Jiwa Cilegon",      anggota: ["Yus", "Bagas", "Ferdi", "Haikal", "Dito"] },
+  { id: "T7",  nama: "Kraken Squad",   game: "mlbb",     kapten: "Tama",   asal: "Kampus Bintang Harapan Serang",    anggota: ["TamaK", "Rafi", "Nabil", "Ical", "Dika"] },
   { id: "T8",  nama: "Titan Nusa",     game: "mlbb",     kapten: "Surya",  asal: "Komunitas Lebak",         anggota: ["SuryaT", "Bram", "Galih", "Ilham", "Panji"] },
 
   { id: "T9",  nama: "Elang Pixel",    game: "valorant", kapten: "Salsa",  asal: "Kampus Sumpah Pemuda Banten",    anggota: ["Sals", "Nox", "Miro", "Zed", "Aji"] },
