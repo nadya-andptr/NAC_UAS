@@ -1,4 +1,3 @@
-
 const ZONA_WAKTU = "+07:00";
 const DURASI_MENIT = 150;   // perkiraan lama satu pertandingan
 
@@ -78,28 +77,28 @@ const JADWAL = [
 ];
 
 const TIM_AWAL = [
-  { id: "T1",  nama: "Garuda Muda",    game: "mlbb",     kapten: "Raka",   asal: "SMK Contoh Serang",       anggota: ["RakaGG", "Vino", "Dimz", "Lintang", "Bayu"] },
+  { id: "T1",  nama: "Garuda Muda",    game: "mlbb",     kapten: "Raka",   asal: "SMK Gemilanh Serang",       anggota: ["RakaGG", "Vino", "Dimz", "Lintang", "Bayu"] },
   { id: "T2",  nama: "Badak Hitam",    game: "mlbb",     kapten: "Fajar",  asal: "Komunitas Cilegon",       anggota: ["Fjr", "Kiki", "Oman", "Reza", "Tio"] },
-  { id: "T3",  nama: "Naga Digital",   game: "mlbb",     kapten: "Dewi",   asal: "Kampus Contoh Banten",    anggota: ["DewiX", "Arka", "Nino", "Sam", "Yuda"] },
+  { id: "T3",  nama: "Naga Digital",   game: "mlbb",     kapten: "Dewi",   asal: "Kampus Cakrawala Banten",    anggota: ["DewiX", "Arka", "Nino", "Sam", "Yuda"] },
   { id: "T4",  nama: "Macan Kumbang",  game: "mlbb",     kapten: "Hadi",   asal: "SMA Contoh Pandeglang",   anggota: ["HadiPro", "Rio", "Dani", "Eka", "Gilang"] },
   { id: "T5",  nama: "Srigala Neon",   game: "mlbb",     kapten: "Mira",   asal: "Komunitas Tangerang",     anggota: ["MiraNeon", "Joko", "Lutfi", "Ucup", "Wawan"] },
   { id: "T6",  nama: "Phoenix Banten", game: "mlbb",     kapten: "Yusuf",  asal: "SMK Contoh Cilegon",      anggota: ["Yus", "Bagas", "Ferdi", "Haikal", "Dito"] },
   { id: "T7",  nama: "Kraken Squad",   game: "mlbb",     kapten: "Tama",   asal: "Kampus Contoh Serang",    anggota: ["TamaK", "Rafi", "Nabil", "Ical", "Dika"] },
   { id: "T8",  nama: "Titan Nusa",     game: "mlbb",     kapten: "Surya",  asal: "Komunitas Lebak",         anggota: ["SuryaT", "Bram", "Galih", "Ilham", "Panji"] },
 
-  { id: "T9",  nama: "Elang Pixel",    game: "valorant", kapten: "Salsa",  asal: "Kampus Contoh Banten",    anggota: ["Sals", "Nox", "Miro", "Zed", "Aji"] },
+  { id: "T9",  nama: "Elang Pixel",    game: "valorant", kapten: "Salsa",  asal: "Kampus Sumpah Pemuda Banten",    anggota: ["Sals", "Nox", "Miro", "Zed", "Aji"] },
   { id: "T10", nama: "Komodo Strike",  game: "valorant", kapten: "Bima",   asal: "Komunitas Tangerang",     anggota: ["Bimz", "Ray", "Hex", "Duta", "Ilo"] },
-  { id: "T11", nama: "Raven Core",     game: "valorant", kapten: "Citra",  asal: "SMA Contoh Serang",       anggota: ["CitraV", "Lux", "Orin", "Pax", "Kai"] },
-  { id: "T12", nama: "Cobra Byte",     game: "valorant", kapten: "Andre",  asal: "Kampus Contoh Cilegon",   anggota: ["AndreC", "Zio", "Neo", "Vex", "Rin"] },
+  { id: "T11", nama: "Raven Core",     game: "valorant", kapten: "Citra",  asal: "SMA Pertiwi Serang",       anggota: ["CitraV", "Lux", "Orin", "Pax", "Kai"] },
+  { id: "T12", nama: "Cobra Byte",     game: "valorant", kapten: "Andre",  asal: "Kampus BIC Cilegon",   anggota: ["AndreC", "Zio", "Neo", "Vex", "Rin"] },
   { id: "T13", nama: "Lynx Static",    game: "valorant", kapten: "Putri",  asal: "Komunitas Serang",        anggota: ["PutriL", "Ash", "Dex", "Fay", "Gio"] },
-  { id: "T14", nama: "Orca Void",      game: "valorant", kapten: "Kevin",  asal: "SMK Contoh Pandeglang",   anggota: ["KevOrca", "Ryu", "Tao", "Uzi", "Wex"] },
+  { id: "T14", nama: "Orca Void",      game: "valorant", kapten: "Kevin",  asal: "SMK Ankt Pandeglang",   anggota: ["KevOrca", "Ryu", "Tao", "Uzi", "Wex"] },
 
-  { id: "T15", nama: "Rajawali Squad", game: "pubgm",    kapten: "Nanda",  asal: "SMA Contoh Pandeglang",   anggota: ["Ndaa", "Pace", "Yoga", "Wira"] },
-  { id: "T16", nama: "Harimau Cyber",  game: "pubgm",    kapten: "Aldi",   asal: "SMK Contoh Serang",       anggota: ["AldiH", "Ben", "Cio", "Dex"] },
-  { id: "T17", nama: "Elang Salju",    game: "pubgm",    kapten: "Vina",   asal: "Kampus Contoh Serang",    anggota: ["VinaE", "Eko", "Fio", "Gus"] },
+  { id: "T15", nama: "Rajawali Squad", game: "pubgm",    kapten: "Nanda",  asal: "SMA Segar Alam Pandeglang",   anggota: ["Ndaa", "Pace", "Yoga", "Wira"] },
+  { id: "T16", nama: "Harimau Cyber",  game: "pubgm",    kapten: "Aldi",   asal: "SMK Science Holic Serang",       anggota: ["AldiH", "Ben", "Cio", "Dex"] },
+  { id: "T17", nama: "Elang Salju",    game: "pubgm",    kapten: "Vina",   asal: "Kampus MoC Serang",    anggota: ["VinaE", "Eko", "Fio", "Gus"] },
   { id: "T18", nama: "Kobra Merah",    game: "pubgm",    kapten: "Rendi",  asal: "Komunitas Cilegon",       anggota: ["Rend", "Han", "Ivo", "Jek"] },
-  { id: "T19", nama: "Banteng Sakti",  game: "pubgm",    kapten: "Joni",   asal: "SMA Contoh Lebak",        anggota: ["JoniB", "Kus", "Lim", "Mus"] },
-  { id: "T20", nama: "Lumba Lumba",    game: "pubgm",    kapten: "Sari",   asal: "Kampus Contoh Tangerang", anggota: ["SariL", "Nur", "Opi", "Pur"] }
+  { id: "T19", nama: "Banteng Sakti",  game: "pubgm",    kapten: "Joni",   asal: "SMA Wawasan Lebak",        anggota: ["JoniB", "Kus", "Lim", "Mus"] },
+  { id: "T20", nama: "Lumba Lumba",    game: "pubgm",    kapten: "Sari",   asal: "Kampus Lentera Tangerang", anggota: ["SariL", "Nur", "Opi", "Pur"] }
 ];
 
 const TIKET = {
