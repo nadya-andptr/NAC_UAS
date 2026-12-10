@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pendaftaran tim dan daftar peserta Nusantara Arena Cup">
+  <meta name="theme-color" content="#281E3C">
+  <title>Tim dan Peserta | Nusantara Arena Cup</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="bintang" viewBox="0 0 24 24"><path d="M12 0C12.6 6.7 17.3 11.4 24 12 17.3 12.6 12.6 17.3 12 24 11.4 17.3 6.7 12.6 0 12 6.7 11.4 11.4 6.7 12 0Z"/></symbol></svg>
+  <header class="header">
+    <div class="wadah header-isi">
+      <a href="index.html" class="logo" aria-label="Nusantara Arena Cup, ke beranda">
+        <svg class="bintang" aria-hidden="true"><use href="#bintang"/></svg>
+        <div><span>NUSANTARA</span><b>ARENA CUP</b></div>
+      </a>
+      <button type="button" id="tombolMenu" class="tombol-menu" aria-expanded="false" aria-controls="menu">Menu</button>
+      <nav id="menu" class="menu" aria-label="Menu utama">
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="jadwal.html">Jadwal</a></li>
+          <li><a href="hasil.html">Hasil</a></li>
+          <li><a href="tim.html" class="aktif" aria-current="page">Tim</a></li>
+          <li><a href="tiket.html">Tiket</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wadah kepala-halaman">
+      <span class="nomor">// team_registration</span>
+      <h1>Pendaftaran Tim</h1>
+      <p class="keterangan">Semua kolom wajib diisi. Satu tim berisi 4&ndash;6 pemain sesuai game.</p>
+    </div>
+    <section class="wadah bagian">
+      <div class="jendela ">
+        <div class="jendela-bar"><span>daftar_tim.exe</span><span class="jendela-tombol" aria-hidden="true"><i></i><i></i><i></i></span></div>
+        <form id="formTim" class="form" novalidate>
+          <div class="kolom">
+            <label for="namaTim">Nama tim</label>
+            <input type="text" id="namaTim" maxlength="25">
+            <small class="galat" data-untuk="namaTim"></small>
+          </div>
+          <div class="kolom">
+            <label for="gameTim">Game</label>
+            <select id="gameTim"><option value="">-- Pilih game --</option></select>
+            <small class="galat" data-untuk="gameTim"></small>
+          </div>
+          <div class="kolom">
+            <label for="kapten">Nama kapten</label>
+            <input type="text" id="kapten" maxlength="50">
+            <small class="galat" data-untuk="kapten"></small>
+          </div>
+          <div class="kolom">
+            <label for="asal">Asal sekolah / kampus</label>
+            <input type="text" id="asal" maxlength="60">
+            <small class="galat" data-untuk="asal"></small>
+          </div>
+          <div class="kolom">
+            <label for="email">Email</label>
+            <input type="email" id="email">
+            <small class="galat" data-untuk="email"></small>
+          </div>
+          <div class="kolom">
+            <label for="hp">Nomor WhatsApp</label>
+            <input type="tel" id="hp" inputmode="numeric" placeholder="08xxxxxxxxxx">
+            <small class="galat" data-untuk="hp"></small>
+          </div>
+          <div class="kolom penuh">
+            <label for="anggota">Nickname pemain (satu per baris, termasuk kapten)</label>
+            <textarea id="anggota" rows="6"></textarea>
+            <small id="infoAnggota" class="keterangan"></small>
+            <small class="galat" data-untuk="anggota"></small>
+          </div>
+          <div class="kolom penuh">
+            <label class="centang"><input type="checkbox" id="setuju"> Saya setuju dengan aturan turnamen</label>
+            <small class="galat" data-untuk="setuju"></small>
+          </div>
+          <button type="submit" class="tombol">Daftarkan tim</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="wadah bagian">
+      <div class="judul-bagian">
+        <span class="nomor">// player_list</span>
+        <h2>Informasi Peserta</h2>
+      </div>
+      <div class="filter">
+        <label>Game
+          <select id="filterPeserta"><option value="semua">Semua game</option></select>
+        </label>
+        <label>Cari tim / asal
+          <input type="search" id="cariPeserta">
+        </label>
+      </div>
+      <p id="ringkasanPeserta" class="keterangan" aria-live="polite"></p>
+      <div id="daftarPeserta" class="grid"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="dama" aria-hidden="true"></div>
+    <div class="wadah">
+      <p class="status-sistem">System online</p>
+      <p><strong>Nusantara Arena Cup 2026</strong> &middot; Turnamen fiktif untuk proyek UAS Pemrograman Web 1.</p>
+      <p>Data pendaftaran dan tiket hanya disimpan di browser ini (LocalStorage).</p>
+      <label class="demo-waktu">Mode demo (simulasi waktu)
+        <select id="waktuDemo">
+          <option value="">Waktu asli</option>
+          <option value="2026-12-15T12:00:00+07:00">Selasa, 15 Des siang</option>
+          <option value="2026-12-17T14:00:00+07:00">Kamis, 17 Des sore</option>
+          <option value="2026-12-20T09:00:00+07:00">Turnamen sudah selesai</option>
+        </select>
+      </label>
+    </div>
+  </footer>
+
+  <dialog id="modalDetail" class="modal">
+    <div class="jendela">
+      <div class="jendela-bar">
+        <span>detail_match.exe</span>
+        <button type="button" id="tutupDetail" class="tutup-modal" aria-label="Tutup detail">&times;</button>
+      </div>
+      <div class="jendela-isi" id="isiDetail"></div>
+    </div>
+  </dialog>
+
+  <div id="notifikasi" class="notifikasi" role="status" aria-live="polite"></div>
+
+  <script src="js/jquery.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/utama.js"></script>
+  <script src="js/tim.js"></script>
+</body>
+</html>

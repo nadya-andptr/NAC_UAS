@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pemesanan tiket nonton Nusantara Arena Cup 2026">
+  <meta name="theme-color" content="#281E3C">
+  <title>Pemesanan Tiket | Nusantara Arena Cup</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="bintang" viewBox="0 0 24 24"><path d="M12 0C12.6 6.7 17.3 11.4 24 12 17.3 12.6 12.6 17.3 12 24 11.4 17.3 6.7 12.6 0 12 6.7 11.4 11.4 6.7 12 0Z"/></symbol></svg>
+  <header class="header">
+    <div class="wadah header-isi">
+      <a href="index.html" class="logo" aria-label="Nusantara Arena Cup, ke beranda">
+        <svg class="bintang" aria-hidden="true"><use href="#bintang"/></svg>
+        <div><span>NUSANTARA</span><b>ARENA CUP</b></div>
+      </a>
+      <button type="button" id="tombolMenu" class="tombol-menu" aria-expanded="false" aria-controls="menu">Menu</button>
+      <nav id="menu" class="menu" aria-label="Menu utama">
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="jadwal.html">Jadwal</a></li>
+          <li><a href="hasil.html">Hasil</a></li>
+          <li><a href="tim.html">Tim</a></li>
+          <li><a href="tiket.html" class="aktif" aria-current="page">Tiket</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wadah kepala-halaman">
+      <span class="nomor">// ticket_booth</span>
+      <h1>Tiket Nonton</h1>
+      <p class="keterangan">Maksimal 5 tiket per pesanan. Beli 4 tiket atau lebih dapat diskon 10%.</p>
+    </div>
+    <section class="wadah bagian">
+      <div id="daftarKategori" class="grid"></div>
+    </section>
+
+    <section class="wadah bagian dua-kolom">
+      <div class="jendela ">
+        <div class="jendela-bar"><span>pesan_tiket.exe</span><span class="jendela-tombol" aria-hidden="true"><i></i><i></i><i></i></span></div>
+        <form id="formTiket" class="form" novalidate>
+          <h2 class="penuh">Form Pemesanan</h2>
+          <div class="kolom penuh">
+            <label for="pembeli">Nama pemesan</label>
+            <input type="text" id="pembeli" maxlength="50">
+            <small class="galat" data-untuk="pembeli"></small>
+          </div>
+          <div class="kolom">
+            <label for="emailTiket">Email</label>
+            <input type="email" id="emailTiket">
+            <small class="galat" data-untuk="emailTiket"></small>
+          </div>
+          <div class="kolom">
+            <label for="hpTiket">Nomor WhatsApp</label>
+            <input type="tel" id="hpTiket" inputmode="numeric">
+            <small class="galat" data-untuk="hpTiket"></small>
+          </div>
+          <div class="kolom">
+            <label for="hariTiket">Hari</label>
+            <select id="hariTiket"><option value="">-- Pilih hari --</option></select>
+            <small class="galat" data-untuk="hariTiket"></small>
+          </div>
+          <div class="kolom">
+            <label for="kategori">Kategori</label>
+            <select id="kategori"><option value="">-- Pilih kategori --</option></select>
+            <small class="galat" data-untuk="kategori"></small>
+          </div>
+          <div class="kolom penuh">
+            <label for="jumlah">Jumlah tiket</label>
+            <input type="number" id="jumlah" min="1" max="5" value="1">
+            <small id="infoStok" class="keterangan"></small>
+            <small class="galat" data-untuk="jumlah"></small>
+          </div>
+          <button type="submit" class="tombol">Pesan tiket</button>
+        </form>
+      </div>
+      <aside aria-live="polite">
+      <div class="jendela ringkasan">
+        <div class="jendela-bar"><span>struk.txt</span><span class="jendela-tombol" aria-hidden="true"><i></i><i></i><i></i></span></div>
+        <div class="jendela-isi">
+          <h2>Ringkasan Biaya</h2>
+          <dl>
+            <div><dt>Harga satuan</dt><dd id="rHarga">Rp0</dd></div>
+            <div><dt>Subtotal</dt><dd id="rSubtotal">Rp0</dd></div>
+            <div><dt>Diskon</dt><dd id="rDiskon">Rp0</dd></div>
+            <div class="total"><dt>Total bayar</dt><dd id="rTotal">Rp0</dd></div>
+          </dl>
+        </div>
+      </div>
+      </aside>
+    </section>
+
+    <section class="wadah bagian">
+      <div class="judul-bagian">
+        <span class="nomor">// my_tickets</span>
+        <h2>Tiket Saya</h2>
+      </div>
+      <div id="riwayatTiket" class="grid"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="dama" aria-hidden="true"></div>
+    <div class="wadah">
+      <p class="status-sistem">System online</p>
+      <p><strong>Nusantara Arena Cup 2026</strong> &middot; Turnamen fiktif untuk proyek UAS Pemrograman Web 1.</p>
+      <p>Data pendaftaran dan tiket hanya disimpan di browser ini (LocalStorage).</p>
+      <label class="demo-waktu">Mode demo (simulasi waktu)
+        <select id="waktuDemo">
+          <option value="">Waktu asli</option>
+          <option value="2026-12-15T12:00:00+07:00">Selasa, 15 Des siang</option>
+          <option value="2026-12-17T14:00:00+07:00">Kamis, 17 Des sore</option>
+          <option value="2026-12-20T09:00:00+07:00">Turnamen sudah selesai</option>
+        </select>
+      </label>
+    </div>
+  </footer>
+
+  <dialog id="modalDetail" class="modal">
+    <div class="jendela">
+      <div class="jendela-bar">
+        <span>detail_match.exe</span>
+        <button type="button" id="tutupDetail" class="tutup-modal" aria-label="Tutup detail">&times;</button>
+      </div>
+      <div class="jendela-isi" id="isiDetail"></div>
+    </div>
+  </dialog>
+
+  <div id="notifikasi" class="notifikasi" role="status" aria-live="polite"></div>
+
+  <script src="js/jquery.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/utama.js"></script>
+  <script src="js/tiket.js"></script>
+</body>
+</html>

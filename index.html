@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Informasi turnamen e-sport Nusantara Arena Cup 2026">
+  <meta name="theme-color" content="#281E3C">
+  <title>Beranda | Nusantara Arena Cup</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="bintang" viewBox="0 0 24 24"><path d="M12 0C12.6 6.7 17.3 11.4 24 12 17.3 12.6 12.6 17.3 12 24 11.4 17.3 6.7 12.6 0 12 6.7 11.4 11.4 6.7 12 0Z"/></symbol></svg>
+  <header class="header">
+    <div class="wadah header-isi">
+      <a href="index.html" class="logo" aria-label="Nusantara Arena Cup, ke beranda">
+        <svg class="bintang" aria-hidden="true"><use href="#bintang"/></svg>
+        <div><span>NUSANTARA</span><b>ARENA CUP</b></div>
+      </a>
+      <button type="button" id="tombolMenu" class="tombol-menu" aria-expanded="false" aria-controls="menu">Menu</button>
+      <nav id="menu" class="menu" aria-label="Menu utama">
+        <ul>
+          <li><a href="index.html" class="aktif" aria-current="page">Beranda</a></li>
+          <li><a href="jadwal.html">Jadwal</a></li>
+          <li><a href="hasil.html">Hasil</a></li>
+          <li><a href="tim.html">Tim</a></li>
+          <li><a href="tiket.html">Tiket</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="orb o1" aria-hidden="true"></div>
+      <div class="orb o2" aria-hidden="true"></div>
+      <div class="lantai" aria-hidden="true"></div>
+      <svg class="bintang hias b1" aria-hidden="true"><use href="#bintang"/></svg>
+      <svg class="bintang hias b2" aria-hidden="true"><use href="#bintang"/></svg>
+      <svg class="bintang hias b3" aria-hidden="true"><use href="#bintang"/></svg>
+      <svg class="bintang hias b4" aria-hidden="true"><use href="#bintang"/></svg>
+      <svg class="bintang hias b5" aria-hidden="true"><use href="#bintang"/></svg>
+      <div class="wadah hero-isi">
+        <div>
+          <p class="label"><span class="titik"></span>Pendaftaran dibuka &middot; 14&ndash;19 Des 2026 &middot; GOR Serang</p>
+          <h1>Buktikan kalau timmu yang <span class="glitch" data-teks="paling hebat">paling hebat!</span></h1>
+          <p class="hero-teks">Turnamen e-sport tiga game untuk pelajar dan mahasiswa. Total hadiah Rp45.000.000, tiket nonton mulai Rp25.000.</p>
+          <div class="aksi">
+            <a class="tombol" href="tim.html">Daftarkan tim</a>
+            <a class="tombol tombol-garis" href="tiket.html">Beli tiket</a>
+          </div>
+        </div>
+        <div class="hero-panel">
+          <div class="stiker" aria-hidden="true"><span>Total hadiah</span><strong>Rp45JT</strong></div>
+          <div class="jendela ">
+        <div class="jendela-bar"><span>countdown.exe</span><span class="jendela-tombol" aria-hidden="true"><i></i><i></i><i></i></span></div>
+        <div class="jendela-isi">
+          <p class="mono-kecil">// Menuju hari pertama</p>
+          <div class="hitung-mundur" aria-label="Hitung mundur menuju hari pertama">
+            <div><strong id="cdHari">0</strong><span>Hari</span></div>
+            <div><strong id="cdJam">0</strong><span>Jam</span></div>
+            <div><strong id="cdMenit">0</strong><span>Menit</span></div>
+            <div><strong id="cdDetik">0</strong><span>Detik</span></div>
+          </div>
+          <p id="statusAcara" class="status-acara"></p>
+        </div>
+      </div>
+        </div>
+      </div>
+    </section>
+    <div class="pita-luar" aria-hidden="true">
+      <div class="pita-teks">
+        <div class="jalur"><span>&#9733; Pendaftaran tim dibuka &nbsp;&#9733;&nbsp; Total hadiah Rp45.000.000 &nbsp;&#9733;&nbsp; Tiket nonton mulai Rp25.000 &nbsp;&#9733;&nbsp; Tiga game, enam hari &nbsp;&#9733;&nbsp; Slot terbatas &#9733; Pendaftaran tim dibuka &nbsp;&#9733;&nbsp; Total hadiah Rp45.000.000 &nbsp;&#9733;&nbsp; Tiket nonton mulai Rp25.000 &nbsp;&#9733;&nbsp; Tiga game, enam hari &nbsp;&#9733;&nbsp; Slot terbatas &#9733;</span><span>&#9733; Pendaftaran tim dibuka &nbsp;&#9733;&nbsp; Total hadiah Rp45.000.000 &nbsp;&#9733;&nbsp; Tiket nonton mulai Rp25.000 &nbsp;&#9733;&nbsp; Tiga game, enam hari &nbsp;&#9733;&nbsp; Slot terbatas &#9733; Pendaftaran tim dibuka &nbsp;&#9733;&nbsp; Total hadiah Rp45.000.000 &nbsp;&#9733;&nbsp; Tiket nonton mulai Rp25.000 &nbsp;&#9733;&nbsp; Tiga game, enam hari &nbsp;&#9733;&nbsp; Slot terbatas &#9733;</span></div>
+      </div>
+    </div>
+
+    <section class="wadah bagian">
+      <div class="judul-bagian">
+        <span class="nomor">// 01 / cabang_game</span>
+        <h2>Cabang Pertandingan</h2>
+        <p class="keterangan">Klik kartu untuk melihat aturan setiap game.</p>
+      </div>
+      <div id="daftarGame" class="grid"></div>
+    </section>
+
+    <section class="wadah bagian">
+      <div class="judul-bagian">
+        <span class="nomor">// 02 / upcoming</span>
+        <h2>Pertandingan Yang Akan Mulai</h2>
+        <p class="keterangan">Belum dimulai. Klik kartu untuk melihat tanggal, jam, lokasi, dan babak.</p>
+      </div>
+      <div id="pertandinganAkan" class="grid"></div>
+      <a class="tautan" href="jadwal.html">Lihat jadwal lengkap &rarr;</a>
+    </section>
+
+    <section class="wadah bagian" id="bagianHasil" hidden>
+      <div class="judul-bagian">
+        <span class="nomor">// 03 / latest_results</span>
+        <h2>Hasil Terbaru</h2>
+      </div>
+      <div id="hasilTerbaru" class="grid"></div>
+      <a class="tautan" href="hasil.html">Lihat semua hasil &rarr;</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="dama" aria-hidden="true"></div>
+    <div class="wadah">
+      <p class="status-sistem">System online</p>
+      <p><strong>&copy; Nusantara Arena Cup 2026</strong> &middot; (Turnamen fiktif)</p>
+      <label class="demo-waktu">Mode demo (simulasi waktu)
+        <select id="waktuDemo">
+          <option value="">Waktu asli</option>
+          <option value="2026-12-15T12:00:00+07:00">Selasa, 15 Des siang</option>
+          <option value="2026-12-17T14:00:00+07:00">Kamis, 17 Des sore</option>
+          <option value="2026-12-20T09:00:00+07:00">Turnamen sudah selesai</option>
+        </select>
+      </label>
+    </div>
+  </footer>
+
+  <dialog id="modalDetail" class="modal">
+    <div class="jendela">
+      <div class="jendela-bar">
+        <span>detail_match.exe</span>
+        <button type="button" id="tutupDetail" class="tutup-modal" aria-label="Tutup detail">&times;</button>
+      </div>
+      <div class="jendela-isi" id="isiDetail"></div>
+    </div>
+  </dialog>
+
+  <div id="notifikasi" class="notifikasi" role="status" aria-live="polite"></div>
+
+  <script src="js/jquery.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/utama.js"></script>
+  <script src="js/beranda.js"></script>
+</body>
+</html>

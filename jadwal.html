@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Jadwal pertandingan Nusantara Arena Cup 2026">
+  <meta name="theme-color" content="#281E3C">
+  <title>Jadwal Pertandingan | Nusantara Arena Cup</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="bintang" viewBox="0 0 24 24"><path d="M12 0C12.6 6.7 17.3 11.4 24 12 17.3 12.6 12.6 17.3 12 24 11.4 17.3 6.7 12.6 0 12 6.7 11.4 11.4 6.7 12 0Z"/></symbol></svg>
+  <header class="header">
+    <div class="wadah header-isi">
+      <a href="index.html" class="logo" aria-label="Nusantara Arena Cup, ke beranda">
+        <svg class="bintang" aria-hidden="true"><use href="#bintang"/></svg>
+        <div><span>NUSANTARA</span><b>ARENA CUP</b></div>
+      </a>
+      <button type="button" id="tombolMenu" class="tombol-menu" aria-expanded="false" aria-controls="menu">Menu</button>
+      <nav id="menu" class="menu" aria-label="Menu utama">
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="jadwal.html" class="aktif" aria-current="page">Jadwal</a></li>
+          <li><a href="hasil.html">Hasil</a></li>
+          <li><a href="tim.html">Tim</a></li>
+          <li><a href="tiket.html">Tiket</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wadah kepala-halaman">
+      <span class="nomor">// match_schedule</span>
+      <h1>Jadwal Pertandingan</h1>
+      <p class="keterangan">Saring berdasarkan game, hari, dan status, atau cari nama tim. Klik kartu untuk detail.</p>
+    </div>
+    <section class="wadah">
+      <form id="filterJadwal" class="filter">
+        <label>Game
+          <select id="filterGame"><option value="semua">Semua game</option></select>
+        </label>
+        <label>Hari
+          <select id="filterHari"><option value="semua">Semua hari</option></select>
+        </label>
+        <label>Status
+          <select id="filterStatus">
+            <option value="semua">Semua status</option>
+            <option value="akan">Belum dimulai</option>
+            <option value="berlangsung">Sedang berlangsung</option>
+            <option value="selesai">Selesai</option>
+          </select>
+        </label>
+        <label>Cari tim
+          <input type="search" id="cariTim" placeholder="Contoh: Garuda">
+        </label>
+        <button type="reset" class="tombol tombol-garis">Reset</button>
+      </form>
+      <p id="jumlahJadwal" class="keterangan" aria-live="polite"></p>
+      <div id="daftarJadwal" class="grid"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="dama" aria-hidden="true"></div>
+    <div class="wadah">
+      <p class="status-sistem">System online</p>
+      <p><strong>Nusantara Arena Cup 2026</strong> &middot; Turnamen fiktif untuk proyek UAS Pemrograman Web 1.</p>
+      <p>Data pendaftaran dan tiket hanya disimpan di browser ini (LocalStorage).</p>
+      <label class="demo-waktu">Mode demo (simulasi waktu)
+        <select id="waktuDemo">
+          <option value="">Waktu asli</option>
+          <option value="2026-12-15T12:00:00+07:00">Selasa, 15 Des siang</option>
+          <option value="2026-12-17T14:00:00+07:00">Kamis, 17 Des sore</option>
+          <option value="2026-12-20T09:00:00+07:00">Turnamen sudah selesai</option>
+        </select>
+      </label>
+    </div>
+  </footer>
+
+  <dialog id="modalDetail" class="modal">
+    <div class="jendela">
+      <div class="jendela-bar">
+        <span>detail_match.exe</span>
+        <button type="button" id="tutupDetail" class="tutup-modal" aria-label="Tutup detail">&times;</button>
+      </div>
+      <div class="jendela-isi" id="isiDetail"></div>
+    </div>
+  </dialog>
+
+  <div id="notifikasi" class="notifikasi" role="status" aria-live="polite"></div>
+
+  <script src="js/jquery.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/utama.js"></script>
+  <script src="js/jadwal.js"></script>
+</body>
+</html>
